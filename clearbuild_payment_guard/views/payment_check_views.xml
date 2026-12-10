@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="cb_payment_check_list" model="ir.ui.view">
+        <field name="name">clearbuild.payment.check.list</field>
+        <field name="model">clearbuild.payment.check</field>
+        <field name="arch" type="xml">
+            <list string="Payment checks" create="0" decoration-muted="state == 'reviewed'" default_order="state, severity, date desc, id desc">
+                <header>
+                    <button name="action_run_recent" type="object" string="Check last 90 days" display="always" groups="account.group_account_invoice"/>
+                    <button name="action_mark_reviewed" type="object" string="Mark as reviewed" groups="account.group_account_invoice"/>
+                </header>
+                <field name="date"/>
+                <field name="rule" width="150px" widget="badge" decoration-danger="rule in ('bank_change', 'duplicate_bill')" decoration-warning="rule == 'unusual_amount'" decoration-info="rule == 'non_working_day'"/>
+                <field name="partner_id" width="190px"/>
+                <field name="move_id" optional="show" width="150px"/>
+                <field name="payment_id" optional="show" width="150px"/>
+                <field name="reason"/>
+                <field name="amount" sum="Total at stake"/>
+                <field name="currency_id" column_invisible="1"/>
+                <field name="state" width="100px" widget="badge" decoration-success="state == 'reviewed'" decoration-warning="state == 'open'"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="cb_payment_check_form" model="ir.ui.view">
+        <field name="name">clearbuild.payment.check.form</field>
+        <field name="model">clearbuild.payment.check</field>
+        <field name="arch" type="xml">
+            <form string="Payment check" create="0">
+                <header>
+                    <button name="action_mark_reviewed" type="object" string="Mark as reviewed" class="btn-primary" invisible="state != 'open'" groups="account.group_account_invoice"/>
+                    <button name="action_reopen" type="object" string="Reopen" invisible="state != 'reviewed'" groups="account.group_account_invoice"/>
+                    <button name="action_open_record" type="object" string="Open the bill or payment"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="rule"/></h1>
+                    </div>
+                    <div class="alert alert-warning" role="alert">
+                        <field name="reason" nolabel="1"/>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="partner_id"/>
+                            <field name="move_id" invisible="not move_id"/>
+                            <field name="payment_id" invisible="not payment_id"/>
+                            <field name="related_move_ids" widget="many2many_tags" invisible="not related_move_ids"/>
+                        </group>
+                        <group>
+                            <field name="date"/>
+                            <field name="amount"/>
+                            <field name="currency_id" invisible="1"/>
+                            <field name="reviewed_by_id" invisible="state != 'reviewed'"/>
+                            <field name="reviewed_on" invisible="state != 'reviewed'"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                    </group>
+                    <field name="note" placeholder="What you found when you checked it (who you called, what they said)."/>
+                    <p class="text-muted small mt-3">
+                        Payment Guard only warns: it never blocks a bill or a payment. A person decides.
+                    </p>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="cb_payment_check_search" model="ir.ui.view">
+        <field name="name">clearbuild.payment.check.search</field>
+        <field name="model">clearbuild.payment.check</field>
+        <field name="arch" type="xml">
+            <search string="Payment checks">
+                <field name="partner_id"/>
+                <field name="move_id"/>
+                <field name="payment_id"/>
+                <filter name="open" string="To review" domain="[('state', '=', 'open')]"/>
+                <filter name="reviewed" string="Reviewed" domain="[('state', '=', 'reviewed')]"/>
+                <separator/>
+                <filter name="duplicate_bill" string="Possible duplicate bills" domain="[('rule', '=', 'duplicate_bill')]"/>
+                <filter name="bank_change" string="Bank account changes" domain="[('rule', '=', 'bank_change')]"/>
+                <filter name="non_working_day" string="Weekend or holiday payments" domain="[('rule', '=', 'non_working_day')]"/>
+                <filter name="unusual_amount" string="Unusual amounts" domain="[('rule', '=', 'unusual_amount')]"/>
+                <group expand="0" string="Group by">
+                    <filter name="group_rule" string="Check" context="{'group_by': 'rule'}"/>
+                    <filter name="group_partner" string="Vendor" context="{'group_by': 'partner_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="cb_payment_check_action" model="ir.actions.act_window">
+        <field name="name">Payment checks</field>
+        <field name="res_model">clearbuild.payment.check</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="cb_payment_check_search"/>
+        <field name="context">{'search_default_open': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Nothing to review</p>
+            <p>
+                Posted vendor bills and outgoing payments are checked for possible duplicates, recent changes of the
+                vendor's bank account, weekend or holiday payment dates and unusual amounts. What deserves a second
+                look shows up here, with its reason.
+            </p>
+        </field>
+    </record>
+
+    <menuitem id="cb_payment_check_menu" name="Payment checks" parent="account.menu_finance_payables"
+              action="cb_payment_check_action" sequence="25" groups="account.group_account_invoice,account.group_account_readonly"/>
+</odoo>

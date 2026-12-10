@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="cb_res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.payment.guard</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='account_vendor_bills']" position="after">
+                <block title="Payment checks" id="cb_payment_checks">
+                    <setting id="cb_duplicate_days" string="Possible duplicate bills" company_dependent="1"
+                             help="Same vendor and same total, with bill dates up to this many days apart. Same references are always shown.">
+                        <field name="cb_duplicate_days"/>
+                    </setting>
+                    <setting id="cb_unusual" string="Unusual amounts" company_dependent="1"
+                             help="A bill above this many times the median of the vendor's previous bills, once it has enough of them.">
+                        <div class="content-group">
+                            <div class="row mt-2">
+                                <label for="cb_unusual_ratio" string="Times the usual" class="col-lg-6 o_light_label"/>
+                                <field name="cb_unusual_ratio"/>
+                            </div>
+                            <div class="row">
+                                <label for="cb_unusual_min_history" string="Previous bills needed" class="col-lg-6 o_light_label"/>
+                                <field name="cb_unusual_min_history"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting id="cb_bank_change" string="Bank account changes" company_dependent="1"
+                             help="A payment to a vendor account added or changed up to this many days before the payment.">
+                        <div class="content-group">
+                            <div class="row mt-2">
+                                <label for="cb_bank_change_days" string="Days before the payment" class="col-lg-6 o_light_label"/>
+                                <field name="cb_bank_change_days"/>
+                            </div>
+                            <div class="row">
+                                <label for="cb_new_vendor_days" string="New vendor if created within (days)" class="col-lg-6 o_light_label"/>
+                                <field name="cb_new_vendor_days"/>
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

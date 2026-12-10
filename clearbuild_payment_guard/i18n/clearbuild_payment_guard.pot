@@ -1,0 +1,489 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* clearbuild_payment_guard
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-10 00:02+0000\n"
+"PO-Revision-Date: 2026-12-10 00:02+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_view_move_form
+msgid "<strong>Payment checks: worth a second look before paying.</strong>"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_view_account_payment_form
+msgid "<strong>Payment checks: worth a second look.</strong>"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_company__cb_unusual_ratio
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_config_settings__cb_unusual_ratio
+msgid ""
+"A bill above this many times the median of the vendor's previous bills is "
+"shown as unusual."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid ""
+"A bill above this many times the median of the vendor's previous bills, once"
+" it has enough of them."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid ""
+"A payment to a vendor account added or changed up to this many days before "
+"the payment."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_company__cb_bank_change_days
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_config_settings__cb_bank_change_days
+msgid ""
+"A payment to a vendor bank account added or changed up to this many days "
+"before is shown."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__amount
+msgid "At stake"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__bank_id
+msgid "Bank"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model,name:clearbuild_payment_guard.model_res_partner_bank
+msgid "Bank Accounts"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields.selection,name:clearbuild_payment_guard.selection__clearbuild_payment_check__rule__bank_change
+msgid "Bank account change"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_company__cb_bank_change_days
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_config_settings__cb_bank_change_days
+msgid "Bank account change: days before the payment"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid "Bank account changes"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__move_id
+msgid "Bill"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+msgid "Check"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_list
+msgid "Check last 90 days"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model,name:clearbuild_payment_guard.model_res_company
+msgid "Companies"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__company_id
+msgid "Company"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model,name:clearbuild_payment_guard.model_res_config_settings
+msgid "Config Settings"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__create_uid
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__create_date
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__currency_id
+msgid "Currency"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__date
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__date
+msgid "Date"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid "Days before the payment"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__display_name
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields.selection,name:clearbuild_payment_guard.selection__clearbuild_payment_check__rule__duplicate_bill
+msgid "Duplicate bill"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_company__cb_duplicate_days
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_config_settings__cb_duplicate_days
+msgid "Duplicate bills: days apart"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__facts
+msgid "Facts"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+msgid "Group by"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__id
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__id
+msgid "ID"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model,name:clearbuild_payment_guard.model_account_move
+msgid "Journal Entry"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__key
+msgid "Key"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__write_uid
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__write_date
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_form
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_list
+msgid "Mark as reviewed"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__name
+msgid "Name"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__new_number
+msgid "New Number"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid "New vendor if created within (days)"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_company__cb_new_vendor_days
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_config_settings__cb_new_vendor_days
+msgid "New vendor: days since creation"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__note
+msgid "Note"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.actions.act_window,help:clearbuild_payment_guard.cb_payment_check_action
+msgid "Nothing to review"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__old_number
+msgid "Old Number"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_bank_statement_line__cb_open_check_count
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_move__cb_open_check_count
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_payment__cb_open_check_count
+msgid "Open payment checks"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_form
+msgid "Open the bill or payment"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__partner_id
+msgid "Partner"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__payment_id
+msgid "Payment"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_form
+msgid ""
+"Payment Guard only warns: it never blocks a bill or a payment. A person "
+"decides."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.actions.server,name:clearbuild_payment_guard.cb_payment_check_cron_ir_actions_server
+msgid "Payment Guard: check the last 90 days"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model,name:clearbuild_payment_guard.model_clearbuild_payment_check
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_form
+msgid "Payment check"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_bank_statement_line__cb_check_summary
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_move__cb_check_summary
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_payment__cb_check_summary
+msgid "Payment check reasons"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.actions.act_window,name:clearbuild_payment_guard.cb_payment_check_action
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_bank_statement_line__cb_check_ids
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_move__cb_check_ids
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_account_payment__cb_check_ids
+#: model:ir.ui.menu,name:clearbuild_payment_guard.cb_payment_check_menu
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_list
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid "Payment checks"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model,name:clearbuild_payment_guard.model_account_payment
+msgid "Payments"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid "Possible duplicate bills"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.actions.act_window,help:clearbuild_payment_guard.cb_payment_check_action
+msgid ""
+"Posted vendor bills and outgoing payments are checked for possible duplicates, recent changes of the\n"
+"                vendor's bank account, weekend or holiday payment dates and unusual amounts. What deserves a second\n"
+"                look shows up here, with its reason."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid "Previous bills needed"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__reason
+msgid "Reason"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__related_move_ids
+msgid "Related bills"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_form
+msgid "Reopen"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields.selection,name:clearbuild_payment_guard.selection__clearbuild_payment_check__state__reviewed
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+msgid "Reviewed"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__reviewed_on
+msgid "Reviewed On"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__reviewed_by_id
+msgid "Reviewed by"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__rule
+msgid "Rule"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid ""
+"Same vendor and same total, with bill dates up to this many days apart. Same"
+" references are always shown."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_view_account_payment_form
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_view_move_form
+msgid "See the checks"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__severity
+msgid "Severity"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__state
+msgid "State"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_company__cb_new_vendor_days
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_config_settings__cb_new_vendor_days
+msgid ""
+"The reason of a bank account change also says the vendor is new when it was "
+"created this many days before the change or less."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_company__cb_unusual_min_history
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_config_settings__cb_unusual_min_history
+msgid ""
+"The unusual amount check needs at least this many previous bills of the "
+"vendor."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.constraint,message:clearbuild_payment_guard.constraint_clearbuild_payment_check_key_company_unique
+msgid "This check already exists."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid "Times the usual"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields.selection,name:clearbuild_payment_guard.selection__clearbuild_payment_check__state__open
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+msgid "To review"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_list
+msgid "Total at stake"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_company__cb_duplicate_days
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_res_config_settings__cb_duplicate_days
+msgid ""
+"Two bills of the same vendor with the same total and bill dates up to this "
+"many days apart are shown as a possible duplicate."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields.selection,name:clearbuild_payment_guard.selection__clearbuild_payment_check__rule__unusual_amount
+msgid "Unusual amount"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_company__cb_unusual_min_history
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_config_settings__cb_unusual_min_history
+msgid "Unusual amount: previous bills needed"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_company__cb_unusual_ratio
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_res_config_settings__cb_unusual_ratio
+msgid "Unusual amount: times the usual"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_res_config_settings_view_form
+msgid "Unusual amounts"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_bank_account_change__user_id
+msgid "User"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,field_description:clearbuild_payment_guard.field_clearbuild_payment_check__partner_id
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+msgid "Vendor"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model,name:clearbuild_payment_guard.model_clearbuild_bank_account_change
+msgid "Vendor bank account change"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields.selection,name:clearbuild_payment_guard.selection__clearbuild_payment_check__rule__non_working_day
+msgid "Weekend or holiday"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_search
+msgid "Weekend or holiday payments"
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model:ir.model.fields,help:clearbuild_payment_guard.field_clearbuild_payment_check__note
+msgid "What the person who reviewed it found."
+msgstr ""
+
+#. module: clearbuild_payment_guard
+#: model_terms:ir.ui.view,arch_db:clearbuild_payment_guard.cb_payment_check_form
+msgid "What you found when you checked it (who you called, what they said)."
+msgstr ""

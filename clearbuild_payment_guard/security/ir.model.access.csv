@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_cb_payment_check_readonly,clearbuild.payment.check readonly,model_clearbuild_payment_check,account.group_account_readonly,1,0,0,0
+access_cb_payment_check_invoice,clearbuild.payment.check billing,model_clearbuild_payment_check,account.group_account_invoice,1,1,0,0
+access_cb_payment_check_manager,clearbuild.payment.check manager,model_clearbuild_payment_check,account.group_account_manager,1,1,1,1
+access_cb_bank_change_readonly,clearbuild.bank.account.change readonly,model_clearbuild_bank_account_change,account.group_account_readonly,1,0,0,0
+access_cb_bank_change_invoice,clearbuild.bank.account.change billing,model_clearbuild_bank_account_change,account.group_account_invoice,1,0,0,0
+access_cb_bank_change_manager,clearbuild.bank.account.change manager,model_clearbuild_bank_account_change,account.group_account_manager,1,0,0,1

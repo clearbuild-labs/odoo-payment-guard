@@ -1,0 +1,154 @@
+<section class="oe_container" style="background:#0B1220;color:#FFFFFF;padding:48px 24px;border-radius:8px;">
+    <div class="oe_row" style="max-width:960px;margin:0 auto;text-align:center;">
+        <h2 style="color:#FFFFFF;font-size:34px;font-weight:700;margin:0 0 12px;">Payment Guard</h2>
+        <p style="color:#2DD4BF;font-size:20px;margin:0 0 18px;">
+            Payment checks for Odoo: duplicate invoices, supplier bank account changes, weekend and holiday payments,
+            unusual amounts.
+        </p>
+        <p style="color:#CBD5E1;font-size:16px;max-width:760px;margin:0 auto;">
+            Every posted vendor bill and every outgoing payment is checked. What deserves a second look shows a warning
+            with its reason, on the bill or payment and in one "Payment checks" list. It never blocks anything: a
+            person decides.
+        </p>
+        <p style="margin:22px 0 0;">
+            <span style="display:inline-block;background:#2DD4BF;color:#0B1220;font-weight:600;padding:6px 14px;border-radius:999px;margin:4px;">Free</span>
+            <span style="display:inline-block;border:1px solid #2DD4BF;color:#2DD4BF;padding:6px 14px;border-radius:999px;margin:4px;">No AI</span>
+            <span style="display:inline-block;border:1px solid #2DD4BF;color:#2DD4BF;padding:6px 14px;border-radius:999px;margin:4px;">Nothing leaves Odoo</span>
+            <span style="display:inline-block;border:1px solid #2DD4BF;color:#2DD4BF;padding:6px 14px;border-radius:999px;margin:4px;">No key, no account</span>
+        </p>
+    </div>
+</section>
+
+<section class="oe_container" style="padding:40px 16px 8px;">
+    <div class="oe_row" style="max-width:960px;margin:0 auto;">
+        <h3 style="color:#0B1220;font-size:24px;font-weight:700;text-align:center;margin-bottom:24px;">What it checks</h3>
+        <div class="row">
+            <div class="col-md-6" style="margin-bottom:20px;">
+                <div style="border:1px solid #E2E8F0;border-left:4px solid #2DD4BF;border-radius:6px;padding:16px;">
+                    <h4 style="color:#0B1220;font-size:18px;font-weight:600;margin-top:0;">Duplicate invoice</h4>
+                    <p style="margin:0;color:#334155;">
+                        Same vendor and same reference, even written differently: "F-2026/0042" and "f2026 42" match
+                        (spaces, punctuation, case and leading zeros are ignored). Or same total with bill dates a few
+                        days apart under another reference. A draft duplicate counts too.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6" style="margin-bottom:20px;">
+                <div style="border:1px solid #E2E8F0;border-left:4px solid #2DD4BF;border-radius:6px;padding:16px;">
+                    <h4 style="color:#0B1220;font-size:18px;font-weight:600;margin-top:0;">Supplier bank account change</h4>
+                    <p style="margin:0;color:#334155;">
+                        A payment to a vendor account that was added, or whose number was changed, shortly before the
+                        payment, when the vendor had another account before. Says so when the vendor itself is new. The
+                        usual pattern of supplier impersonation fraud. Only the last four digits are shown.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6" style="margin-bottom:20px;">
+                <div style="border:1px solid #E2E8F0;border-left:4px solid #2DD4BF;border-radius:6px;padding:16px;">
+                    <h4 style="color:#0B1220;font-size:18px;font-weight:600;margin-top:0;">Weekend or holiday payment</h4>
+                    <p style="margin:0;color:#334155;">
+                        A payment dated on a Saturday, a Sunday or a public holiday of the company's working schedule
+                        (the global time off you already keep in Odoo). Rarely wrong, but worth a second look.
+                    </p>
+                </div>
+            </div>
+            <div class="col-md-6" style="margin-bottom:20px;">
+                <div style="border:1px solid #E2E8F0;border-left:4px solid #2DD4BF;border-radius:6px;padding:16px;">
+                    <h4 style="color:#0B1220;font-size:18px;font-weight:600;margin-top:0;">Unusual amount</h4>
+                    <p style="margin:0;color:#334155;">
+                        A bill well above what that vendor usually bills: more than 2.5 times the median of its previous
+                        posted bills, once it has at least 4 of them. Catches inflated or mistyped bills.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container" style="padding:24px 16px;">
+    <div class="oe_row" style="max-width:1100px;margin:0 auto;">
+        <h3 style="color:#0B1220;font-size:24px;font-weight:700;text-align:center;">One list of what to review</h3>
+        <p style="text-align:center;color:#334155;max-width:760px;margin:0 auto 18px;">
+            Vendors &gt; Payment checks. Each line says why, with the figures and the records it rests on. Mark it as
+            reviewed with a note on what you found; running the checks again keeps your review.
+        </p>
+        <img src="checks.png" alt="Payment checks list with invented vendors" style="max-width:100%;border:1px solid #E2E8F0;border-radius:6px;box-shadow:0 4px 18px rgba(11,18,32,0.12);"/>
+    </div>
+</section>
+
+<section class="oe_container" style="padding:24px 16px;">
+    <div class="oe_row" style="max-width:1100px;margin:0 auto;">
+        <h3 style="color:#0B1220;font-size:24px;font-weight:700;text-align:center;">The reason, right on the bill</h3>
+        <p style="text-align:center;color:#334155;max-width:760px;margin:0 auto 18px;">
+            The same reference written differently, caught when the second bill is posted.
+        </p>
+        <img src="duplicate_bill.png" alt="Vendor bill with a possible duplicate warning" style="max-width:100%;border:1px solid #E2E8F0;border-radius:6px;box-shadow:0 4px 18px rgba(11,18,32,0.12);"/>
+        <p style="text-align:center;color:#334155;max-width:760px;margin:28px auto 18px;">
+            A bill four times what the vendor usually bills.
+        </p>
+        <img src="unusual_amount.png" alt="Vendor bill with an unusual amount warning" style="max-width:100%;border:1px solid #E2E8F0;border-radius:6px;box-shadow:0 4px 18px rgba(11,18,32,0.12);"/>
+    </div>
+</section>
+
+<section class="oe_container" style="padding:24px 16px;">
+    <div class="oe_row" style="max-width:1100px;margin:0 auto;">
+        <h3 style="color:#0B1220;font-size:24px;font-weight:700;text-align:center;">And on the payment</h3>
+        <p style="text-align:center;color:#334155;max-width:760px;margin:0 auto 18px;">
+            The vendor added a new account the same day it was paid. Worth a phone call to a known contact before the
+            money leaves.
+        </p>
+        <img src="bank_change.png" alt="Vendor payment with a bank account change warning" style="max-width:100%;border:1px solid #E2E8F0;border-radius:6px;box-shadow:0 4px 18px rgba(11,18,32,0.12);"/>
+    </div>
+</section>
+
+<section class="oe_container" style="padding:24px 16px;">
+    <div class="oe_row" style="max-width:960px;margin:0 auto;">
+        <h3 style="color:#0B1220;font-size:24px;font-weight:700;text-align:center;">Your thresholds, per company</h3>
+        <p style="text-align:center;color:#334155;max-width:760px;margin:0 auto 18px;">
+            Invoicing settings &gt; Payment checks. The defaults work out of the box.
+        </p>
+        <div style="text-align:center;">
+            <img src="settings.png" alt="Payment checks settings" style="max-width:100%;border:1px solid #E2E8F0;border-radius:6px;"/>
+        </div>
+    </div>
+</section>
+
+<section class="oe_container" style="padding:24px 16px;">
+    <div class="oe_row" style="max-width:960px;margin:0 auto;">
+        <h3 style="color:#0B1220;font-size:24px;font-weight:700;text-align:center;">How it works</h3>
+        <ul style="color:#334155;font-size:15px;line-height:1.7;">
+            <li>The checks run when a vendor bill or an outgoing vendor payment is posted, every day for the last 90
+                days, and when you click "Check last 90 days" in the list.</li>
+            <li>A check that no longer holds (the duplicate was cancelled) goes away by itself. A reviewed check keeps
+                its review.</li>
+            <li>It only warns. A bill or payment is never blocked, and if a check ever fails, the posting still goes
+                through.</li>
+            <li>Plain rules in Python, readable in the module. No AI, no external service, no data sent anywhere, no
+                activation key.</li>
+            <li>Needs only Invoicing (account). Tested on Odoo 18.0 Community. Multi-company: each company sees its own
+                checks and has its own thresholds.</li>
+            <li>English and Spanish included.</li>
+        </ul>
+        <p style="color:#64748B;font-size:13px;">
+            All companies, people, references and account numbers in the screenshots are invented.
+            Example names: Suministros Levante Ejemplo SL, Papelería Norte Ejemplo SL, Consultoría Delta Ejemplo SL.
+        </p>
+    </div>
+</section>
+
+<section class="oe_container" style="background:#F1F5F9;padding:36px 24px;border-radius:8px;margin-top:16px;">
+    <div class="oe_row" style="max-width:860px;margin:0 auto;text-align:center;">
+        <h3 style="color:#0B1220;font-size:22px;font-weight:700;margin-top:0;">Made by Clearbuild Labs</h3>
+        <p style="color:#334155;">
+            We build invoice and payment automation for finance teams: reading vendor invoices of any format, matching
+            them with purchase orders and receipts, and explaining every exception in plain language before anything
+            is posted in Odoo.
+        </p>
+        <p style="margin:18px 0 0;">
+            <a href="https://clearbuildlabs.com/en/use-cases/invoice-processing/" target="_blank" rel="noopener"
+               style="display:inline-block;background:#0B1220;color:#FFFFFF;padding:10px 20px;border-radius:6px;text-decoration:none;font-weight:600;">
+                See invoice processing with Clearbuild Labs
+            </a>
+        </p>
+    </div>
+</section>
