@@ -4,6 +4,7 @@ from datetime import timedelta
 from odoo import api, fields, models
 
 from .. import rules
+from .compat import ODOO, OPEN_PAYMENT_STATES
 
 _logger = logging.getLogger(__name__)
 
@@ -15,7 +16,6 @@ RULE_SELECTION = [
 ]
 # Highest first, for the order of the list.
 SEVERITY = {"bank_change": 0, "duplicate_bill": 1, "unusual_amount": 2, "non_working_day": 3}
-OPEN_PAYMENT_STATES = ("in_process", "paid")
 
 
 class PaymentCheck(models.Model):
@@ -45,9 +45,12 @@ class PaymentCheck(models.Model):
     reviewed_on = fields.Datetime(readonly=True)
     note = fields.Text(help="What the person who reviewed it found.")
 
-    _sql_constraints = [
-        ("key_company_unique", "unique(key, company_id)", "This check already exists."),
-    ]
+    if ODOO >= 19:
+        _key_company_unique = models.Constraint("unique(key, company_id)", "This check already exists.")
+    else:
+        _sql_constraints = [
+            ("key_company_unique", "unique(key, company_id)", "This check already exists."),
+        ]
 
     @api.depends("rule", "move_id", "payment_id")
     def _compute_name(self):
