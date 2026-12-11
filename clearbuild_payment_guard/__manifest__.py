@@ -16,7 +16,7 @@ payment and in a "Payment checks" list:
 
 It never blocks a bill or a payment, calls no external service and needs no key.
 """,
-    "version": "18.0.1.0.1",
+    "version": "19.0.1.0.1",
     "category": "Accounting",
     "author": "Clearbuild Labs",
     "maintainer": "Clearbuild Labs",

@@ -81,10 +81,9 @@
                 <filter name="bank_change" string="Bank account changes" domain="[('rule', '=', 'bank_change')]"/>
                 <filter name="non_working_day" string="Weekend or holiday payments" domain="[('rule', '=', 'non_working_day')]"/>
                 <filter name="unusual_amount" string="Unusual amounts" domain="[('rule', '=', 'unusual_amount')]"/>
-                <group expand="0" string="Group by">
+                <separator/>
                     <filter name="group_rule" string="Check" context="{'group_by': 'rule'}"/>
                     <filter name="group_partner" string="Vendor" context="{'group_by': 'partner_id'}"/>
-                </group>
             </search>
         </field>
     </record>

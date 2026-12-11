@@ -1,5 +1,7 @@
 from odoo import api, fields, models
 
+from .compat import LIST_VIEW
+
 
 class AccountPayment(models.Model):
     _inherit = "account.payment"
@@ -35,7 +37,7 @@ class AccountPayment(models.Model):
             "type": "ir.actions.act_window",
             "name": "Payment checks",
             "res_model": "clearbuild.payment.check",
-            "view_mode": "list,form",
+            "view_mode": f"{LIST_VIEW},form",
             "domain": [("payment_id", "=", self.id)],
             "context": {"create": False},
         }
